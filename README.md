@@ -1,3 +1,15 @@
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-bio-research.svg" alt="bio-research: Preregistered empirical studies and reproducible neurobiology pipelines." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://harperz9.github.io/research.html">harperz9.github.io Research</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
+
 # bio-research
 
 Preregistered empirical studies and reproducible Python pipelines in neurobiology (trauma connectivity, longitudinal hippocampal MRI, opsin kinetics, neuronal microtubule/tau stability) and Pacific Northwest forest pathology and mycology.
